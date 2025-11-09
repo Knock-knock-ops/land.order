@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет о проделанной работе</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #2a3a7c, #3a4a8c);
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .slide {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+        
+        .slide:hover {
+            transform: translateY(-5px);
+        }
+        
+        h1 {
+            color: #1a2a6c;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 3px solid #1a2a6c;
+            padding-bottom: 15px;
+        }
+        
+        h2 {
+            color: #2a3a7c;
+            font-size: 1.8rem;
+            margin: 25px 0 15px;
+        }
+        
+        h3 {
+            color: #3a4a8c;
+            font-size: 1.4rem;
+            margin: 20px 0 10px;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        .highlight {
+            background-color: #e6f2ff;
+            padding: 15px;
+            border-left: 4px solid #1a2a6c;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .contact-info {
+            background: #f0f5ff;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: #f0f5ff;
+            border-radius: 8px;
+            margin: 10px;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #1a2a6c;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        
+        .task-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .task-card {
+            background: #f9fbff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3a4a8c;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        
+        .task-card h4 {
+            color: #2a3a7c;
+            margin-bottom: 10px;
+        }
+        
+        .completed {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .subtitle {
+            color: #5a6a9c;
+            font-size: 1.3rem;
+            margin-top: 10px;
+        }
+        
+        .conclusion {
+            background: linear-gradient(135deg, #1a2a6c, #2a3a7c);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .conclusion h2 {
+            color: white;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .slide {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .task-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Слайд 1: Титульный -->
+        <div class="slide">
+            <div class="header">
+                <h1>ОТЧЕТ О РЕЗУЛЬТАТАХ РАБОТЫ</h1>
+                <p class="subtitle">за отчетный период</p>
+                <h2>Соломко Антон Викторович</h2>
+                <p class="subtitle">Руководитель отдела продаж ООО ЦТР «Некст»</p>
+            </div>
+        </div>
+
+        <!-- Слайд 2: Ключевые достижения -->
+        <div class="slide">
+            <h2>Ключевые достижения</h2>
+            <p class="completed">Все поставленные задачи выполнены + реализованы дополнительные инициативы</p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">основных задач выполнено</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">11</div>
+                    <div class="stat-label">дополнительных инициатив</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">компаний в базе клиентов</div>
+                </div>
+            </div>
+            
+            <div class="task-list">
+                <div class="task-card">
+                    <h4>Оптимизация CRM</h4>
+                    <p>Автоматизация уведомлений, интеграция телефонии, ИИ-анализ диалогов</p>
+                </div>
+                <div class="task-card">
+                    <h4>Внедрение KPI</h4>
+                    <p>Система мотивации по прогрессу, а не только по закрытым сделкам</p>
+                </div>
+                <div class="task-card">
+                    <h4>Процессы продаж</h4>
+                    <p>Построены воронки, разработана модель продаж</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Слайд 3: Оптимизация процессов продаж -->
+        <div class="slide">
+            <h2>Оптимизация процессов продаж</h2>
+            <p>Проведена комплексная работа по аналитике и систематизации процессов отдела продаж:</p>
+            
+            <div class="highlight">
+                <h3>Анализ и систематизация</h3>
+                <ul>
+                    <li>Проведен аудит "зависших" сделок с выявлением ключевых проблем</li>
+                    <li>Разработана модель продаж</li>
+                    <li>Построены воронки: первичные/повторные/ключевые</li>
+                    <li>Определены этапы цикла и критерии переходов между ними</li>
+                </ul>
+            </div>
+            
+            <h3>Результаты аудита "зависших" сделок</h3>
+            <ul>
+                <li>Давно не ведутся активности по сделкам</li>
+                <li>Отсутствие задач и дел в Битрикс24</li>
+                <li>Низкая заинтересованность со стороны заказчика</li>
+                <li>Недостаточная вовлеченность отдела продаж</li>
+            </ul>
+        </div>
+
+        <!-- Слайд 4: Автоматизация и CRM -->
+        <div class="slide">
+            <h2>Автоматизация и модернизация CRM</h2>
+            <p>Проведена комплексная работа по оптимизации CRM-системы для повышения эффективности работы отдела:</p>
+            
+            <div class="task-list">
+                <div class="task-card">
+                    <h4>Автоуведомления</h4>
+                    <p>Роботы для уведомлений об изменении статуса сделки</p>
+                </div>
+                <div class="task-card">
+                    <h4>Обязательные поля</h4>
+                    <p>Добавлены обязательные поля для заполнения</p>
+                </div>
+                <div class="task-card">
+                    <h4>Интеграция</h4>
+                    <p>Интегрирована телефония и мессенджеры</p>
+                </div>
+                <div class="task-card">
+                    <h4>Запись диалогов</h4>
+                    <p>Настроена система записи диалогов</p>
+                </div>
+                <div class="task-card">
+                    <h4>ИИ-анализ</h4>
+                    <p>Добавлен ИИ для транскрибации и резюмирования диалогов</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Слайд 5: Маркетинг и лидогенерация -->
+        <div class="slide">
+            <h2>Маркетинг и лидогенерация</h2>
+            <p>Разработаны и внедрены процессы привлечения и прогрева потенциальных клиентов:</p>
+            
+            <h3>База клиентов</h3>
+            <ul>
+                <li>Сформирована база 500+ компаний</li>
+                <li>Сегментация на Hot/Warm/Cold</li>
+                <li>Приоритезация по потенциальной ценности</li>
+            </ul>
+            
+            <h3>Nurturing-процесс</h3>
+            <ul>
+                <li>Создана воронка "прогрева" для холодных клиентов</li>
+                <li>Цикл писем с полезным контентом</li>
+                <li>Тестирование платформы Юнисендлер</li>
+            </ul>
+            
+            <h3>Outbound-маркетинг</h3>
+            <ul>
+                <li>Процесс лидогенерации через СПАРК и открытые источники</li>
+                <li>Холодные звонки и поиск ЛПР/ЛВР</li>
+                <li>Сегментация базы на "тёплые" ниши</li>
+                <li>Email-рассылки и активность в конференциях</li>
+            </ul>
+        </div>
+
+        <!-- Слайд 6: Мотивация и обучение -->
+        <div class="slide">
+            <h2>Мотивация и обучение команды</h2>
+            <p>Создана комплексная система развития и мотивации сотрудников отдела продаж:</p>
+            
+            <div class="highlight">
+                <h3>Система KPI и мотивации</h3>
+                <ul>
+                    <li>Разработаны KPI по прогрессу</li>
+                    <li>Внедрена система финансовой стимуляции сотрудников</li>
+                    <li>Подписаны контракты с учетом новых KPI</li>
+                </ul>
+            </div>
+            
+            <h3>Обучение и развитие</h3>
+            <ul>
+                <li>Еженедельные разборы кейсов (по четвергам в 15:00)</li>
+                <li>Создана база ответов на возражения на основе реальных диалогов</li>
+                <li>Разработан и проведен курс по продажам в Битрикс24</li>
+                <li>Проведено обучение команды по новым процессам продаж</li>
+            </ul>
+        </div>
+
+        <!-- Слайд 7: Инструменты и шаблоны -->
+        <div class="slide">
+            <h2>Инструменты и шаблоны</h2>
+            <p>Разработаны инструменты для упрощения рабочих процессов и повышения эффективности:</p>
+            
+            <div class="task-list">
+                <div class="task-card">
+                    <h4>Шаблон КП</h4>
+                    <p>Создан шаблон коммерческого предложения</p>
+                </div>
+                <div class="task-card">
+                    <h4>Калькулятор ROI</h4>
+                    <p>Разрабатывается собственный калькулятор ROI для клиентов</p>
+                </div>
+                <div class="task-card">
+                    <h4>База возражений</h4>
+                    <p>Создана база ответов на возражения на основе реальных диалогов</p>
+                </div>
+                <div class="task-card">
+                    <h4>Процессная матрица</h4>
+                    <p>Разработана процессная матрица для стандартизации рабочих процессов</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Слайд 8: Дополнительные инициативы -->
+        <div class="slide">
+            <h2>Дополнительные инициативы</h2>
+            <p>Помимо основных задач, реализован ряд дополнительных проектов:</p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">внедренных систем</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">обучающих курса</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">аналитических отчета</div>
+                </div>
+            </div>
+            
+            <div class="task-list">
+                <div class="task-card">
+                    <h4>Внедрение систем</h4>
+                    <p>СПАРК, IP-телефония МАНГО, интеграция с CRM</p>
+                </div>
+                <div class="task-card">
+                    <h4>Аналитика</h4>
+                    <p>Конкурентный анализ, данные для прогноза по ПАО ММК</p>
+                </div>
+                <div class="task-card">
+                    <h4>Обучение</h4>
+                    <p>Курс по продажам в Битрикс24, обучение RPA-разработке</p>
+                </div>
+                <div class="task-card">
+                    <h4>Документация</h4>
+                    <p>Описание функционала сотрудника, технология продаж, отчет по показателям</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Слайд 9: Результаты и эффекты -->
+        <div class="slide">
+            <h2>Результаты и эффекты</h2>
+            <p>Реализованные изменения привели к следующим улучшениям:</p>
+            
+            <div class="highlight">
+                <h3>Ключевые результаты</h3>
+                <ul>
+                    <li>Повышена прозрачность и контролируемость сделок</li>
+                    <li>Улучшена мотивация и эффективность менеджеров</li>
+                    <li>Создана система лидогенерации и nurturing-коммуникаций</li>
+                    <li>Ускорена подготовка коммерческих предложений</li>
+                    <li>Унифицированы процессы продаж</li>
+                    <li>Заложена основа для масштабирования отдела</li>
+                </ul>
+            </div>
+            
+            <h3>Долгосрочные эффекты</h3>
+            <ul>
+                <li>Сокращение времени на обработку возражений благодаря базе ответов</li>
+                <li>Увеличение конверсии на каждом этапе воронки продаж</li>
+                <li>Повышение качества данных в CRM для аналитики</li>
+                <li>Снижение времени адаптации новых сотрудников</li>
+                <li>Улучшение прогнозирования продаж</li>
+            </ul>
+        </div>
+
+        <!-- Слайд 10: Заключение -->
+        <div class="conclusion">
+            <h2>Заключение</h2>
+            <p>За отчетный период выполнены все поставленные задачи в полном объеме. Дополнительно реализован ряд инициатив, укрепляющих операционную эффективность отдела продаж.</p>
+            
+            <div class="highlight" style="background: rgba(255,255,255,0.1); border-left: 4px solid white;">
+                <p>Создана прочная основа для дальнейшего роста и масштабирования отдела продаж. Все процессы документированы, сотрудники обучены, внедрены системы контроля и мотивации.</p>
+            </div>
+            
+            <p style="text-align: center; margin-top: 20px; font-weight: bold; font-size: 1.2rem;">Рекомендуется признать выполненные задачи исполненными.</p>
+        </div>
+
+        <!-- Слайд 11: Контакты -->
+        <div class="slide">
+            <h2>Контактная информация</h2>
+            
+            <div class="contact-info">
+                <h3>Соломко Антон Викторович</h3>
+                <p>Руководитель отдела продаж<br>ООО ЦТР «Некст»</p>
+                
+                <div style="margin-top: 25px;">
+                    <p><strong>Телефон:</strong> +7 908 709 65-46</p>
+                    <p><strong>E-mail:</strong> solomko.av@mmk.ru</p>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 30px; color: #5a6a9c;">Благодарю за внимание!</p>
+        </div>
+    </div>
+
+    <script>
+        // Простая анимация появления элементов при прокрутке
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.slide');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            slides.forEach(slide => {
+                slide.style.opacity = 0;
+                slide.style.transform = 'translateY(20px)';
+                slide.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(slide);
+            });
+        });
+    </script>
+</body>
+</html>
